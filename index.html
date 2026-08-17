@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Deadline Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>📅 Student Deadline Tracker</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#deadline">Deadlines</a>
+        <a href="#exam">Exams</a>
+        <a href="#notice">Notices</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h1>Never Miss Your Deadline</h1>
+    <p>Manage your assignments, lab reports and exams easily.</p>
+    <button onclick="showDate()">Today's Date</button>
+    <p id="date"></p>
+</section>
+
+<section id="deadline">
+    <h2>Upcoming Deadlines</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>📝 Assignment</h3>
+            <p>Algorithm Design</p>
+            <b>20 August 2026</b>
+        </div>
+
+        <div class="card">
+            <h3>💻 Lab Report</h3>
+            <p>Operating System</p>
+            <b>23 August 2026</b>
+        </div>
+
+        <div class="card">
+            <h3>🌐 Project</h3>
+            <p>Web Programming</p>
+            <b>28 August 2026</b>
+        </div>
+
+    </div>
+</section>
+
+<section id="exam">
+    <h2>📚 Exam Schedule</h2>
+
+    <table>
+        <tr>
+            <th>Course</th>
+            <th>Date</th>
+            <th>Time</th>
+        </tr>
+
+        <tr>
+            <td>SE214</td>
+            <td>25 August</td>
+            <td>10:00 AM</td>
+        </tr>
+
+        <tr>
+            <td>Operating System</td>
+            <td>27 August</td>
+            <td>11:30 AM</td>
+        </tr>
+    </table>
+</section>
+
+<section id="notice">
+    <h2>📢 Important Notices</h2>
+
+    <div class="notice">
+        Project Submission: 18 August 2026
+    </div>
+
+    <div class="notice">
+        Lab Viva: Check your schedule
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Student Deadline Tracker</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
